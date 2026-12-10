@@ -303,15 +303,14 @@ class ComposerStaticInit971ada262890473cd1ad51a47f33e20b
         'I' =>
         array (
             'Itqan\\Typography\\' => 17,
-            'Itqan\\Notifications\\' => 20,
             'Itqan\\Theme\\' => 12,
+            'Itqan\\Statistics\\' => 17,
+            'Itqan\\PreviewCards\\' => 19,
+            'Itqan\\Notifications\\' => 20,
             'Itqan\\MailerLite\\' => 17,
             'Itqan\\Discussions\\' => 18,
             'Itqan\\ComposerTools\\' => 20,
             'Itqan\\CommunityMcp\\' => 19,
-            'Itqan\\Llms\\' => 11,
-            'Itqan\\PreviewCards\\' => 19,
-            'Itqan\\Statistics\\' => 17,
             'Irmmr\\RTLCss\\' => 13,
             'Irmmr\\FlarumRtlSupport\\' => 23,
             'Intervention\\Image\\' => 19,
@@ -923,13 +922,21 @@ class ComposerStaticInit971ada262890473cd1ad51a47f33e20b
         array (
             0 => __DIR__ . '/..' . '/itqan/flarum-typography/src',
         ),
-        'Itqan\\Notifications\\' =>
-        array (
-          0 => __DIR__ . '/..' . '/itqan/flarum-notifications/src',
-        ),
         'Itqan\\Theme\\' =>
         array (
             0 => __DIR__ . '/..' . '/itqan/flarum-theme/src',
+        ),
+        'Itqan\\Statistics\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/itqan/flarum-statistics/src',
+        ),
+        'Itqan\\PreviewCards\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/itqan/flarum-preview-cards/src',
+        ),
+        'Itqan\\Notifications\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/itqan/flarum-notifications/src',
         ),
         'Itqan\\MailerLite\\' =>
         array (
@@ -946,18 +953,6 @@ class ComposerStaticInit971ada262890473cd1ad51a47f33e20b
         'Itqan\\CommunityMcp\\' =>
         array (
             0 => __DIR__ . '/..' . '/itqan/community-mcp/src',
-        ),
-        'Itqan\\Llms\\' =>
-        array (
-            0 => __DIR__ . '/../..' . '/packages/itqan-llms/src',
-        ),
-        'Itqan\\PreviewCards\\' =>
-        array (
-            0 => __DIR__ . '/../..' . '/packages/itqan-preview-cards/src',
-        ),
-        'Itqan\\Statistics\\' =>
-        array (
-            0 => __DIR__ . '/../..' . '/packages/itqan-statistics/src',
         ),
         'Irmmr\\RTLCss\\' =>
         array (

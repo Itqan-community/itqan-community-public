@@ -3740,16 +3740,16 @@
         },
         {
             "name": "flarum/mentions",
-            "version": "v1.8.5",
+            "version": "v1.8.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/mentions.git",
-                "reference": "cda26a4fbfa39b646c6d63394b281b004ddf69b6"
+                "reference": "b525234bc64183c4463a624eac79e15432beb734"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/mentions/zipball/cda26a4fbfa39b646c6d63394b281b004ddf69b6",
-                "reference": "cda26a4fbfa39b646c6d63394b281b004ddf69b6",
+                "url": "https://api.github.com/repos/flarum/mentions/zipball/b525234bc64183c4463a624eac79e15432beb734",
+                "reference": "b525234bc64183c4463a624eac79e15432beb734",
                 "shasum": ""
             },
             "require": {
@@ -3820,7 +3820,7 @@
                     "type": "website"
                 }
             ],
-            "time": "2024-11-06T14:59:27+00:00"
+            "time": "2026-11-06T19:41:03+00:00"
         },
         {
             "name": "flarum/nicknames",
@@ -6986,16 +6986,16 @@
         },
         {
             "name": "ianm/follow-users",
-            "version": "1.4.11",
+            "version": "1.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/imorland/follow-users.git",
-                "reference": "171dac1e4e26c4cf747bde9502fb68a7ddd275c4"
+                "reference": "8790e87df4afdaacb007296feb01fd0d154ed56c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/imorland/follow-users/zipball/171dac1e4e26c4cf747bde9502fb68a7ddd275c4",
-                "reference": "171dac1e4e26c4cf747bde9502fb68a7ddd275c4",
+                "url": "https://api.github.com/repos/imorland/follow-users/zipball/8790e87df4afdaacb007296feb01fd0d154ed56c",
+                "reference": "8790e87df4afdaacb007296feb01fd0d154ed56c",
                 "shasum": ""
             },
             "require": {
@@ -7006,7 +7006,7 @@
                 "flarum/approval": "*",
                 "flarum/gdpr": "dev-main",
                 "flarum/phpstan": "*",
-                "flarum/testing": "*",
+                "flarum/testing": "^1.0",
                 "fof/user-directory": "*"
             },
             "type": "flarum-extension",
@@ -7067,7 +7067,7 @@
                     "url": "https://www.buymeacoffee.com/ianm1"
                 }
             ],
-            "time": "2025-01-17T15:19:41+00:00"
+            "time": "2026-11-28T07:18:34+00:00"
         },
         {
             "name": "ianm/html-head",
@@ -8678,7 +8678,7 @@
         },
         {
             "name": "itqan/flarum-composer-tools",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-composer-tools",
@@ -8731,7 +8731,7 @@
         },
         {
             "name": "itqan/flarum-discussions",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-discussions",
@@ -8783,7 +8783,7 @@
         },
         {
             "name": "itqan/flarum-mailerlite",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-mailerlite",
@@ -8842,7 +8842,7 @@
         },
         {
             "name": "itqan/flarum-notifications",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-notifications",
@@ -8884,7 +8884,7 @@
         },
         {
             "name": "itqan/flarum-preview-cards",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-preview-cards",
@@ -8934,7 +8934,7 @@
         },
         {
             "name": "itqan/flarum-statistics",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-statistics",
@@ -8984,7 +8984,7 @@
         },
         {
             "name": "itqan/flarum-theme",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-theme",
@@ -9037,7 +9037,7 @@
         },
         {
             "name": "itqan/flarum-typography",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-typography",
@@ -11597,7 +11597,7 @@
         },
         {
             "name": "mtareq/flarum-nested-replies",
-            "version": "dev-fix/security-flarum-1.8.22",
+            "version": "dev-fix/security-mentions-followusers",
             "dist": {
                 "type": "path",
                 "url": "packages/flarum-replies-extension",
