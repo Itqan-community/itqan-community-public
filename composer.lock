@@ -3939,16 +3939,16 @@
         },
         {
             "name": "flarum/mentions",
-            "version": "v2.0.2",
+            "version": "v2.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/mentions.git",
-                "reference": "6f1ce8720c028bd7c0a7d229c0a48696754ae5ce"
+                "reference": "9382c9b27b5874e97e1ff1d932ed9378b7924059"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/mentions/zipball/6f1ce8720c028bd7c0a7d229c0a48696754ae5ce",
-                "reference": "6f1ce8720c028bd7c0a7d229c0a48696754ae5ce",
+                "url": "https://api.github.com/repos/flarum/mentions/zipball/9382c9b27b5874e97e1ff1d932ed9378b7924059",
+                "reference": "9382c9b27b5874e97e1ff1d932ed9378b7924059",
                 "shasum": ""
             },
             "require": {
@@ -4021,7 +4021,7 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-10-17T21:11:37+00:00"
+            "time": "2026-11-06T19:39:08+00:00"
         },
         {
             "name": "flarum/messages",
@@ -5545,19 +5545,20 @@
         },
         {
             "name": "fof/oauth",
-            "version": "2.0.1",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/FriendsOfFlarum/oauth.git",
-                "reference": "905afed7a141b19f910d86d2ce91877d481c9c44"
+                "reference": "7a4d395d077a459e937dc9e88c3513fcf0eca0b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/FriendsOfFlarum/oauth/zipball/905afed7a141b19f910d86d2ce91877d481c9c44",
-                "reference": "905afed7a141b19f910d86d2ce91877d481c9c44",
+                "url": "https://api.github.com/repos/FriendsOfFlarum/oauth/zipball/7a4d395d077a459e937dc9e88c3513fcf0eca0b8",
+                "reference": "7a4d395d077a459e937dc9e88c3513fcf0eca0b8",
                 "shasum": ""
             },
             "require": {
+                "firebase/php-jwt": "^6.10 || ^7.0",
                 "flarum/core": "^2.0.0",
                 "league/oauth2-facebook": "^2.2.0",
                 "league/oauth2-github": "^3.1.0",
@@ -5622,7 +5623,7 @@
                     "role": "Developer"
                 }
             ],
-            "description": "Allow users to log in with GitHub, Facebook, Google, Discord, GitLab, LinkedIn, and more!",
+            "description": "Allow users to log in with Flarum, GitHub, Facebook, Google, Discord, GitLab, LinkedIn, and more!",
             "homepage": "https://friendsofflarum.org",
             "keywords": [
                 "discord",
@@ -5646,7 +5647,7 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-10-23T16:15:44+00:00"
+            "time": "2026-11-12T10:05:40+00:00"
         },
         {
             "name": "fof/pwa",
@@ -7176,16 +7177,16 @@
         },
         {
             "name": "ianm/follow-users",
-            "version": "2.0.0",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/imorland/follow-users.git",
-                "reference": "2df883a6643855e2a676c323eb537d2371033bf3"
+                "reference": "96be8ee8cdaca51e5d01a5fb2be050af7593328e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/imorland/follow-users/zipball/2df883a6643855e2a676c323eb537d2371033bf3",
-                "reference": "2df883a6643855e2a676c323eb537d2371033bf3",
+                "url": "https://api.github.com/repos/imorland/follow-users/zipball/96be8ee8cdaca51e5d01a5fb2be050af7593328e",
+                "reference": "96be8ee8cdaca51e5d01a5fb2be050af7593328e",
                 "shasum": ""
             },
             "require": {
@@ -7258,7 +7259,7 @@
                     "url": "https://www.buymeacoffee.com/ianm1"
                 }
             ],
-            "time": "2026-10-20T09:58:42+00:00"
+            "time": "2026-11-28T07:08:40+00:00"
         },
         {
             "name": "ianm/html-head",
