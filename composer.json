@@ -34,7 +34,7 @@
         "flarum-locale/arabic": "dev-main",
         "flarum/approval": "*",
         "flarum/bbcode": "*",
-        "flarum/core": "v1.8.17",
+        "flarum/core": "v1.8.22",
         "flarum/emoji": "*",
         "flarum/extension-manager": "*",
         "flarum/flags": "*",

@@ -58,7 +58,7 @@
             ],
             "authors": [
                 {
-                    "name": "Rafa\u0142 Ca\u0142ka",
+                    "name": "Rafał Całka",
                     "homepage": "https://github.com/rafaucau",
                     "role": "Developer"
                 }
@@ -2696,7 +2696,7 @@
             ],
             "authors": [
                 {
-                    "name": "Friedrich Gro\u00dfe",
+                    "name": "Friedrich Große",
                     "email": "friedrich.grosse@gmail.com",
                     "homepage": "https://github.com/FGrosse",
                     "role": "Author"
@@ -3154,17 +3154,17 @@
         },
         {
             "name": "flarum/core",
-            "version": "v1.8.17",
-            "version_normalized": "1.8.17.0",
+            "version": "v1.8.22",
+            "version_normalized": "1.8.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/flarum-core.git",
-                "reference": "bbf6d4c114778d231ed8b2c391fa5179a68a19f2"
+                "reference": "1fd8e3636ed9fd8a9750faca2f20e4b7180ced9e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/flarum-core/zipball/bbf6d4c114778d231ed8b2c391fa5179a68a19f2",
-                "reference": "bbf6d4c114778d231ed8b2c391fa5179a68a19f2",
+                "url": "https://api.github.com/repos/flarum/flarum-core/zipball/1fd8e3636ed9fd8a9750faca2f20e4b7180ced9e",
+                "reference": "1fd8e3636ed9fd8a9750faca2f20e4b7180ced9e",
                 "shasum": ""
             },
             "require": {
@@ -3223,7 +3223,7 @@
             "require-dev": {
                 "flarum/testing": "^1.0.0"
             },
-            "time": "2026-06-15T10:56:21+00:00",
+            "time": "2026-11-20T08:24:11+00:00",
             "type": "library",
             "extra": {
                 "flarum-cli": {
@@ -3974,17 +3974,17 @@
         },
         {
             "name": "flarum/nicknames",
-            "version": "v1.8.2",
-            "version_normalized": "1.8.2.0",
+            "version": "v1.8.3",
+            "version_normalized": "1.8.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/nicknames.git",
-                "reference": "ab4ab706ea778f26fb923b31a3f3a2f76c5ecbc6"
+                "reference": "dc9f36bf6667d038dbd33dc6ae59bc75630263a3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/nicknames/zipball/ab4ab706ea778f26fb923b31a3f3a2f76c5ecbc6",
-                "reference": "ab4ab706ea778f26fb923b31a3f3a2f76c5ecbc6",
+                "url": "https://api.github.com/repos/flarum/nicknames/zipball/dc9f36bf6667d038dbd33dc6ae59bc75630263a3",
+                "reference": "dc9f36bf6667d038dbd33dc6ae59bc75630263a3",
                 "shasum": ""
             },
             "require": {
@@ -3994,7 +3994,7 @@
                 "flarum/core": "1.x-dev",
                 "flarum/testing": "^1.0.0"
             },
-            "time": "2024-10-26T22:15:50+00:00",
+            "time": "2026-03-06T17:04:27+00:00",
             "type": "flarum-extension",
             "extra": {
                 "flarum-cli": {
@@ -4663,7 +4663,7 @@
             ],
             "authors": [
                 {
-                    "name": "Dani\u00ebl Klabbers",
+                    "name": "Daniël Klabbers",
                     "email": "daniel+flarum@klabbers.email",
                     "homepage": "http://hyn.io"
                 },
@@ -4845,7 +4845,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "david.s@redevs.org",
                     "role": "Developer"
                 }
@@ -4992,7 +4992,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+fof@datitisev.me",
                     "role": "Developer"
                 },
@@ -5074,7 +5074,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+fof@datitisev.me",
                     "role": "Developer"
                 }
@@ -5245,7 +5245,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+fof@datitisev.me",
                     "role": "Developer"
                 }
@@ -5324,7 +5324,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+fof@datitisev.me",
                     "role": "Developer"
                 },
@@ -5442,17 +5442,17 @@
         },
         {
             "name": "fof/oauth",
-            "version": "1.7.3",
-            "version_normalized": "1.7.3.0",
+            "version": "1.8.0",
+            "version_normalized": "1.8.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/FriendsOfFlarum/oauth.git",
-                "reference": "6daa88a0101ff6336f842193f446dd0f51317b86"
+                "reference": "3383c759a7e904b6de3fb25a4043aa5c9e041b39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/FriendsOfFlarum/oauth/zipball/6daa88a0101ff6336f842193f446dd0f51317b86",
-                "reference": "6daa88a0101ff6336f842193f446dd0f51317b86",
+                "url": "https://api.github.com/repos/FriendsOfFlarum/oauth/zipball/3383c759a7e904b6de3fb25a4043aa5c9e041b39",
+                "reference": "3383c759a7e904b6de3fb25a4043aa5c9e041b39",
                 "shasum": ""
             },
             "require": {
@@ -5479,7 +5479,7 @@
                 "flarum/phpstan": "*",
                 "flarum/testing": "^1.0.0"
             },
-            "time": "2025-12-17T08:23:59+00:00",
+            "time": "2026-09-29T15:09:27+00:00",
             "type": "flarum-extension",
             "extra": {
                 "flagrow": {
@@ -5697,7 +5697,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+reflar@datitisev.me",
                     "homepage": "https://datitisev.me",
                     "role": "Developer"
@@ -5788,7 +5788,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+fof@datitisev.me",
                     "role": "Developer"
                 }
@@ -5888,7 +5888,7 @@
                     "homepage": "https://clarkwinkelmann.com/"
                 },
                 {
-                    "name": "Dani\u00ebl Klabbers",
+                    "name": "Daniël Klabbers",
                     "email": "daniel@klabbers.email",
                     "homepage": "http://luceos.com"
                 }
@@ -5971,7 +5971,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "david.s@redevs.org",
                     "role": "Developer"
                 }
@@ -6067,7 +6067,7 @@
             ],
             "authors": [
                 {
-                    "name": "Dani\u00ebl Klabbers",
+                    "name": "Daniël Klabbers",
                     "email": "daniel@klabbers.email",
                     "homepage": "https://luceos.com/"
                 }
@@ -6257,7 +6257,7 @@
             ],
             "authors": [
                 {
-                    "name": "David Sevilla Mart\u00edn",
+                    "name": "David Sevilla Martín",
                     "email": "me+fof@datitisev.me",
                     "role": "Developer"
                 }
@@ -6976,7 +6976,7 @@
                     "homepage": "https://github.com/Nyholm"
                 },
                 {
-                    "name": "M\u00e1rk S\u00e1gi-Kaz\u00e1r",
+                    "name": "Márk Sági-Kazár",
                     "email": "mark.sagikazar@gmail.com",
                     "homepage": "https://github.com/sagikazarmark"
                 },
@@ -7173,7 +7173,7 @@
                     "homepage": "https://github.com/Nyholm"
                 },
                 {
-                    "name": "M\u00e1rk S\u00e1gi-Kaz\u00e1r",
+                    "name": "Márk Sági-Kazár",
                     "email": "mark.sagikazar@gmail.com",
                     "homepage": "https://github.com/sagikazarmark"
                 },
@@ -7183,7 +7183,7 @@
                     "homepage": "https://github.com/Tobion"
                 },
                 {
-                    "name": "M\u00e1rk S\u00e1gi-Kaz\u00e1r",
+                    "name": "Márk Sági-Kazár",
                     "email": "mark.sagikazar@gmail.com",
                     "homepage": "https://sagikazarmark.hu"
                 }
@@ -8967,13 +8967,83 @@
             "install-path": "../irmmr/rtlcss"
         },
         {
+            "name": "itqan/community-mcp",
+            "version": "dev-main",
+            "version_normalized": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "packages/itqan-community-mcp",
+                "reference": "e673594349e1b93a2031f9ac915722bc94715ba8"
+            },
+            "require": {
+                "flarum/core": "^1.8.0 || ^2.0",
+                "php": "^8.1"
+            },
+            "suggest": {
+                "flarum/tags": "Enables tag taxonomy and tag filtering in MCP tools"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-extension": {
+                    "title": "Itqan Community MCP",
+                    "category": "feature",
+                    "optional-dependencies": [
+                        "flarum-tags",
+                        "fof-user-bio",
+                        "v17development-user-badges",
+                        "flarum-likes",
+                        "flarum-sticky",
+                        "flarum-approval"
+                    ],
+                    "icon": {
+                        "name": "fas fa-robot",
+                        "backgroundColor": "#0d9488",
+                        "color": "#ffffff"
+                    }
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Itqan\\CommunityMcp\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Itqan\\CommunityMcp\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Itqan Community",
+                    "email": "a.abduraghman@itqan.dev"
+                }
+            ],
+            "description": "Model Context Protocol (MCP) Server & LLM Markdown endpoints for Itqan Community (Flarum 1.x & 2.x)",
+            "keywords": [
+                "ai",
+                "flarum",
+                "itqan",
+                "llm",
+                "mcp",
+                "quran"
+            ],
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../itqan/community-mcp"
+        },
+        {
             "name": "itqan/flarum-composer-tools",
-            "version": "dev-feat/comment-feed-window",
-            "version_normalized": "dev-feat/comment-feed-window",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-composer-tools",
-                "reference": "d6d1bbbfaf065527c01684e41e1758155d974ffa"
+                "reference": "d8b1ccc5fb8b5689266d6a4a34b5667e98a886b1"
             },
             "require": {
                 "flarum/core": "^1.8.0"
@@ -9024,12 +9094,12 @@
         },
         {
             "name": "itqan/flarum-discussions",
-            "version": "dev-feat/comment-feed-window",
-            "version_normalized": "dev-feat/comment-feed-window",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-discussions",
-                "reference": "cdea7d38613d050c08b943c5e8236d5b91f11011"
+                "reference": "29f3100ca6cb4ac97fc6289bb55af752fd1426dd"
             },
             "require": {
                 "flarum/core": "^1.8.0"
@@ -9079,12 +9149,12 @@
         },
         {
             "name": "itqan/flarum-mailerlite",
-            "version": "dev-feat/comment-feed-window",
-            "version_normalized": "dev-feat/comment-feed-window",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-mailerlite",
-                "reference": "9fce2996b0cdf209c39e4ee806487e5befe1a35b"
+                "reference": "ea7376b0443206fa858514f8f0b041ad453bf5e8"
             },
             "require": {
                 "flarum/core": "^1.8.0",
@@ -9140,13 +9210,164 @@
             "install-path": "../itqan/flarum-mailerlite"
         },
         {
+            "name": "itqan/flarum-notifications",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
+            "dist": {
+                "type": "path",
+                "url": "packages/itqan-notifications",
+                "reference": "081383e9d1aa696ebf283df9004ce6e57c6fd6a6"
+            },
+            "require": {
+                "flarum/core": "^1.8.0"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-extension": {
+                    "title": "Itqan Notifications",
+                    "category": "feature",
+                    "icon": {
+                        "name": "far fa-bell",
+                        "color": "#ffffff",
+                        "backgroundColor": "#0D9488"
+                    }
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Itqan\\Notifications\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Itqan Community",
+                    "email": "a.abduraghman@itqan.dev"
+                }
+            ],
+            "description": "Itqan community notifications — do-not-disturb toggle",
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../itqan/flarum-notifications"
+        },
+        {
+            "name": "itqan/flarum-preview-cards",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
+            "dist": {
+                "type": "path",
+                "url": "packages/itqan-preview-cards",
+                "reference": "73afeabac8c4cbe753fd07c0bc34f521c0e6a77e"
+            },
+            "require": {
+                "flarum/core": "^1.8.0",
+                "v17development/flarum-seo": "^2.0.9"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-extension": {
+                    "title": "Itqan Preview Cards",
+                    "category": "feature",
+                    "icon": {
+                        "name": "fas fa-image",
+                        "color": "#ffffff",
+                        "backgroundColor": "#064e3b"
+                    }
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Itqan\\PreviewCards\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Itqan Community",
+                    "email": "a.abduraghman@itqan.dev"
+                }
+            ],
+            "description": "Generated Open Graph preview cards for discussions, built to typeset Arabic correctly",
+            "keywords": [
+                "arabic",
+                "flarum",
+                "opengraph",
+                "preview",
+                "rtl"
+            ],
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../itqan/flarum-preview-cards"
+        },
+        {
+            "name": "itqan/flarum-statistics",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
+            "dist": {
+                "type": "path",
+                "url": "packages/itqan-statistics",
+                "reference": "0b406ede368530031bc7d204d6a8081df7726d70"
+            },
+            "require": {
+                "flarum/core": "^1.8.0 || ^2.0.0"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-extension": {
+                    "title": "Itqan Community Statistics",
+                    "category": "feature",
+                    "icon": {
+                        "name": "fas fa-chart-line",
+                        "color": "#ffffff",
+                        "backgroundColor": "#0d9488"
+                    }
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Itqan\\Statistics\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Itqan Community",
+                    "email": "a.abduraghman@itqan.dev"
+                }
+            ],
+            "description": "Community analytics dashboard with daily trends, engagement segmentation, rolling 12-month charts, and team tracking.",
+            "keywords": [
+                "analytics",
+                "dashboard",
+                "flarum",
+                "itqan",
+                "statistics",
+                "teams"
+            ],
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../itqan/flarum-statistics"
+        },
+        {
             "name": "itqan/flarum-theme",
-            "version": "dev-feat/comment-feed-window",
-            "version_normalized": "dev-feat/comment-feed-window",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-theme",
-                "reference": "0227d077b129fc08276a8e897301d68c4117b6ff"
+                "reference": "9525586f76ba565feb772fe664d315b0279b76f3"
             },
             "require": {
                 "flarum/core": "^1.8.0"
@@ -9183,7 +9404,7 @@
                     "email": "a.abduraghman@itqan.dev"
                 }
             ],
-            "description": "Itqan community theme \u2014 per-user light, dark and automatic colour schemes",
+            "description": "Itqan community theme — per-user light, dark and automatic colour schemes",
             "keywords": [
                 "accessibility",
                 "dark-mode",
@@ -9197,12 +9418,12 @@
         },
         {
             "name": "itqan/flarum-typography",
-            "version": "dev-feat/comment-feed-window",
-            "version_normalized": "dev-feat/comment-feed-window",
+            "version": "dev-fix/security-flarum-1.8.22",
+            "version_normalized": "dev-fix/security-flarum-1.8.22",
             "dist": {
                 "type": "path",
                 "url": "packages/itqan-typography",
-                "reference": "0c549114f22b46190a4e52197fd06bbbb6cb47ba"
+                "reference": "a8df89f86fb3258b263b3a49ff3cef210195eb24"
             },
             "require": {
                 "flarum/core": "^1.8.0"
@@ -9237,7 +9458,7 @@
                     "email": "a.abduraghman@itqan.dev"
                 }
             ],
-            "description": "Arabic typography for the Itqan community \u2014 self-hosted webfonts, preloaded, with matched fallback metrics",
+            "description": "Arabic typography for the Itqan community — self-hosted webfonts, preloaded, with matched fallback metrics",
             "keywords": [
                 "arabic",
                 "flarum",
@@ -9249,53 +9470,6 @@
                 "relative": true
             },
             "install-path": "../itqan/flarum-typography"
-        },
-        {
-            "name": "mtareq/flarum-nested-replies",
-            "version": "dev-master",
-            "version_normalized": "dev-master",
-            "dist": {
-                "type": "path",
-                "url": "packages/flarum-replies-extension",
-                "reference": "master"
-            },
-            "require": {
-                "flarum/core": "^1.8 || ^2.0"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flarum-extension": {
-                    "title": "Nested Replies",
-                    "category": "theme",
-                    "icon": {
-                        "name": "fas fa-comments",
-                        "backgroundColor": "#FF4500",
-                        "color": "#fff"
-                    }
-                }
-            },
-            "installation-source": "dist",
-            "autoload": {
-                "psr-4": {
-                    "Mtareq\\NestedReplies\\": "src/"
-                }
-            },
-            "license": [
-                "MIT"
-            ],
-            "description": "Restyle Flarum discussions as nested reply threads with indentation, collapsible comments and voting.",
-            "keywords": [
-                "discussion",
-                "flarum",
-                "nested",
-                "replies",
-                "theme",
-                "threads"
-            ],
-            "transport-options": {
-                "relative": true
-            },
-            "install-path": "../mtareq/flarum-nested-replies"
         },
         {
             "name": "jaybizzle/crawler-detect",
@@ -9554,7 +9728,7 @@
                     "email": "igor@wiedler.ch"
                 },
                 {
-                    "name": "Robert Sch\u00f6nthal",
+                    "name": "Robert Schönthal",
                     "email": "seroscho@googlemail.com"
                 }
             ],
@@ -9685,7 +9859,7 @@
             ],
             "authors": [
                 {
-                    "name": "J\u00e9r\u00f4me Gamez",
+                    "name": "Jérôme Gamez",
                     "email": "jerome@gamez.name"
                 }
             ],
@@ -9769,7 +9943,7 @@
             ],
             "authors": [
                 {
-                    "name": "J\u00e9r\u00f4me Gamez",
+                    "name": "Jérôme Gamez",
                     "homepage": "https://github.com/jeromegamez"
                 }
             ],
@@ -9855,7 +10029,7 @@
             ],
             "authors": [
                 {
-                    "name": "J\u00e9r\u00f4me Gamez",
+                    "name": "Jérôme Gamez",
                     "homepage": "https://github.com/jeromegamez"
                 }
             ],
@@ -10296,7 +10470,7 @@
             ],
             "authors": [
                 {
-                    "name": "Lu\u00eds Cobucci",
+                    "name": "Luís Cobucci",
                     "email": "lcobucci@gmail.com"
                 }
             ],
@@ -10368,7 +10542,7 @@
             ],
             "authors": [
                 {
-                    "name": "Lu\u00eds Cobucci",
+                    "name": "Luís Cobucci",
                     "email": "lcobucci@gmail.com",
                     "role": "Developer"
                 }
@@ -11914,6 +12088,53 @@
             "install-path": "../monolog/monolog"
         },
         {
+            "name": "mtareq/flarum-nested-replies",
+            "version": "dev-master",
+            "version_normalized": "dev-master",
+            "dist": {
+                "type": "path",
+                "url": "packages/flarum-replies-extension",
+                "reference": "master"
+            },
+            "require": {
+                "flarum/core": "^1.8 || ^2.0"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-extension": {
+                    "title": "Nested Replies",
+                    "category": "theme",
+                    "icon": {
+                        "name": "fas fa-comments",
+                        "backgroundColor": "#FF4500",
+                        "color": "#fff"
+                    }
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Mtareq\\NestedReplies\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "Restyle Flarum discussions as nested reply threads with indentation, collapsible comments and voting.",
+            "keywords": [
+                "discussion",
+                "flarum",
+                "nested",
+                "replies",
+                "theme",
+                "threads"
+            ],
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../mtareq/flarum-nested-replies"
+        },
+        {
             "name": "mtdowling/jmespath.php",
             "version": "2.8.0",
             "version_normalized": "2.8.0.0",
@@ -12148,7 +12369,7 @@
                     "homepage": "https://nette.org/contributors"
                 }
             ],
-            "description": "\ud83d\udcd0 Nette Schema: validating data structures against a given Schema.",
+            "description": "📐 Nette Schema: validating data structures against a given Schema.",
             "homepage": "https://nette.org",
             "keywords": [
                 "config",
@@ -12228,7 +12449,7 @@
                     "homepage": "https://nette.org/contributors"
                 }
             ],
-            "description": "\ud83d\udee0  Nette Utils: lightweight utilities for string & array manipulation, image handling, safe JSON encoding/decoding, validation, slug or strong password generating etc.",
+            "description": "🛠  Nette Utils: lightweight utilities for string & array manipulation, image handling, safe JSON encoding/decoding, validation, slug or strong password generating etc.",
             "homepage": "https://nette.org",
             "keywords": [
                 "array",
@@ -12439,7 +12660,7 @@
             ],
             "authors": [
                 {
-                    "name": "M\u00e1rk S\u00e1gi-Kaz\u00e1r",
+                    "name": "Márk Sági-Kazár",
                     "email": "mark.sagikazar@gmail.com"
                 }
             ],
@@ -13487,7 +13708,7 @@
                     "homepage": "https://sorgalla.com/"
                 },
                 {
-                    "name": "Christian L\u00fcck",
+                    "name": "Christian Lück",
                     "email": "christian@clue.engineering",
                     "homepage": "https://clue.engineering/"
                 },
@@ -15084,7 +15305,7 @@
                     "email": "fabien@symfony.com"
                 },
                 {
-                    "name": "Jean-Fran\u00e7ois Simon",
+                    "name": "Jean-François Simon",
                     "email": "jeanfrancois.simon@sensiolabs.com"
                 },
                 {
@@ -17167,7 +17388,7 @@
             ],
             "authors": [
                 {
-                    "name": "Hasan \u00d6zbey",
+                    "name": "Hasan Özbey",
                     "email": "hasanoozbey@gmail.com",
                     "homepage": "https://github.com/the-turk"
                 }
@@ -18081,7 +18302,7 @@
                     "homepage": "https://github.com/agar"
                 },
                 {
-                    "name": "Martin Janto\u0161ovi\u010d",
+                    "name": "Martin Jantošovič",
                     "homepage": "https://github.com/Mordred"
                 }
             ],
@@ -18168,220 +18389,6 @@
                 "source": "https://github.com/wohali/oauth2-discord-new/tree/1.2.1"
             },
             "install-path": "../wohali/oauth2-discord-new"
-        },
-        {
-            "name": "mtareq/flarum-nested-replies",
-            "version": "1.0.0",
-            "version_normalized": "1.0.0.0",
-            "dist": {
-                "type": "path",
-                "url": "packages/flarum-replies-extension",
-                "reference": "main"
-            },
-            "require": {
-                "flarum/core": "^1.8 || ^2.0"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flarum-extension": {
-                    "title": "Nested Replies",
-                    "category": "theme",
-                    "icon": {
-                        "name": "fas fa-comments",
-                        "backgroundColor": "#FF4500",
-                        "color": "#fff"
-                    }
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Mtareq\\NestedReplies\\": "src/"
-                }
-            },
-            "install-path": "../mtareq/flarum-nested-replies"
-        },
-        {
-            "name": "itqan/flarum-notifications",
-            "version": "dev-staging",
-            "version_normalized": "dev-staging",
-            "dist": {
-                "type": "path",
-                "url": "packages/itqan-notifications",
-                "reference": null
-            },
-            "require": {
-                "flarum/core": "^1.8.0"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flarum-extension": {
-                    "title": "Itqan Notifications",
-                    "category": "feature",
-                    "icon": {
-                        "name": "far fa-bell",
-                        "color": "#ffffff",
-                        "backgroundColor": "#0D9488"
-                    }
-                }
-            },
-            "installation-source": "dist",
-            "autoload": {
-                "psr-4": {
-                    "Itqan\\Notifications\\": "src/"
-                }
-            },
-            "license": [
-                "MIT"
-            ],
-            "description": "Itqan community notifications \u2014 do-not-disturb toggle",
-            "transport-options": {
-                "relative": true
-            },
-            "install-path": "../itqan/flarum-notifications"
-        },
-        {
-            "name": "itqan/flarum-llms",
-            "version": "dev-main",
-            "version_normalized": "dev-main",
-            "dist": {
-                "type": "path",
-                "url": "packages/itqan-llms",
-                "reference": "main"
-            },
-            "require": {
-                "php": "^8.0",
-                "flarum/core": "^1.8.0"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flarum-extension": {
-                    "title": "Itqan LLMs",
-                    "category": "feature",
-                    "icon": {
-                        "name": "fas fa-robot",
-                        "color": "#ffffff",
-                        "backgroundColor": "#064e3b"
-                    }
-                }
-            },
-            "installation-source": "dist",
-            "transport-options": {
-                "relative": true
-            },
-            "install-path": "../itqan/flarum-llms"
-        },
-        {
-            "name": "itqan/flarum-preview-cards",
-            "version": "dev-main",
-            "version_normalized": "dev-main",
-            "dist": {
-                "type": "path",
-                "url": "packages/itqan-preview-cards",
-                "reference": "main"
-            },
-            "require": {
-                "flarum/core": "^1.8.0",
-                "v17development/flarum-seo": "*"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flarum-extension": {
-                    "title": "Itqan Preview Cards",
-                    "category": "feature",
-                    "icon": {
-                        "name": "fas fa-image",
-                        "color": "#ffffff",
-                        "backgroundColor": "#064e3b"
-                    }
-                }
-            },
-            "installation-source": "dist",
-            "transport-options": {
-                "relative": true
-            },
-            "install-path": "../itqan/flarum-preview-cards"
-        },
-        {
-            "name": "itqan/flarum-statistics",
-            "version": "dev-main",
-            "version_normalized": "dev-main",
-            "dist": {
-                "type": "path",
-                "url": "packages/itqan-statistics",
-                "reference": "main"
-            },
-            "require": {
-                "flarum/core": "^1.8.0"
-            },
-            "type": "flarum-extension",
-            "autoload": {
-                "psr-4": {
-                    "Itqan\\Statistics\\": "src/"
-                }
-            },
-            "extra": {
-                "flarum-extension": {
-                    "title": "Itqan Community Statistics",
-                    "category": "feature",
-                    "icon": {
-                        "name": "fas fa-chart-line",
-                        "color": "#ffffff",
-                        "backgroundColor": "#0d9488"
-                    }
-                }
-            },
-            "installation-source": "dist",
-            "transport-options": {
-                "relative": true
-            },
-            "install-path": "../itqan/flarum-statistics"
-        },
-        {
-            "name": "itqan/community-mcp",
-            "version": "dev-main",
-            "version_normalized": "dev-main",
-            "dist": {
-                "type": "path",
-                "url": "packages/itqan-community-mcp",
-                "reference": "main"
-            },
-            "require": {
-                "php": "^8.1",
-                "flarum/core": "^1.8.0 || ^2.0"
-            },
-            "suggest": {
-                "flarum/tags": "Enables tag taxonomy and tag filtering in MCP tools"
-            },
-            "type": "flarum-extension",
-            "autoload": {
-                "psr-4": {
-                    "Itqan\\CommunityMcp\\": "src/"
-                }
-            },
-            "extra": {
-                "flarum-extension": {
-                    "title": "Itqan Community MCP",
-                    "category": "feature",
-                    "optional-dependencies": [
-                        "flarum-tags",
-                        "fof-user-bio",
-                        "v17development-user-badges",
-                        "flarum-likes",
-                        "flarum-sticky",
-                        "flarum-approval"
-                    ],
-                    "icon": {
-                        "name": "fas fa-robot",
-                        "color": "#ffffff",
-                        "backgroundColor": "#0d9488"
-                    }
-                }
-            },
-            "installation-source": "dist",
-            "transport-options": {
-                "relative": true
-            },
-            "install-path": "../itqan/community-mcp"
         }
     ],
     "dev": true,
